@@ -2,11 +2,29 @@
   "name": "eufylife-mcp",
   "version": "1.0.0",
   "description": "MCP server for EufyLife smart scale body composition data",
+  "author": "Matthew Hall",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MatthewHallCom/eufylife-mcp.git"
+  },
+  "homepage": "https://github.com/MatthewHallCom/eufylife-mcp",
+  "bugs": {
+    "url": "https://github.com/MatthewHallCom/eufylife-mcp/issues"
+  },
+  "keywords": ["mcp", "eufylife", "eufy", "smart-scale", "body-composition", "health"],
   "module": "src/index.ts",
   "type": "module",
   "bin": {
     "eufylife-mcp": "src/index.ts"
   },
+  "files": [
+    "src",
+    "package.json",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "bun run src/index.ts",
     "typecheck": "bun x tsc --noEmit"
