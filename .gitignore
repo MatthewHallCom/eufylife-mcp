@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+scripts/api-responses/
+*.log
+.omc/
+.mcp.json
+.claude
